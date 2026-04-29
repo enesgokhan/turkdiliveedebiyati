@@ -1,0 +1,59 @@
+@media print {
+  :root {
+    --bg: #fff;
+    --bg-elev: #f5f5f5;
+    --ink: #000;
+    --ink-soft: #222;
+    --ink-muted: #555;
+    --rule: #999;
+    --accent: #000;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .next-prev,
+  .quiz__actions,
+  .timeline { display: none !important; }
+
+  .site-main {
+    padding: 0;
+    min-height: 0;
+  }
+
+  .container { padding: 0; max-width: none; }
+
+  a { color: #000; text-decoration: underline; }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: #555;
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  p, li, blockquote {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .pull-quote, figure, blockquote {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .dropcap::first-letter {
+    color: #000;
+  }
+}
